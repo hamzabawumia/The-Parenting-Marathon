@@ -21,6 +21,8 @@ What is happening at age 10? Brief summary of development.
 - Goal 1
 - Goal 2
 
+## Series to watch:
+MythBusters Jr.: Teams middle and high school builders with Adam Savage to test physics, robotics, and engineering myths through full-scale experiments.
 ---
 
 [← Age 9](age-09.md) | [Next → Age 11](age-11.md)
