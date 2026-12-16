@@ -30,6 +30,8 @@ What is happening at age 7? Brief summary of development.
 - Goal 1
 - Goal 2
 
+## Series to Watch:
+Brainchild: Explains neurology, germs, memory, and social media with experiments and humor geared toward elementary viewers.
 ---
 
 [← Age 6](age-06.md) | [Next → Age 8](age-08.md)
