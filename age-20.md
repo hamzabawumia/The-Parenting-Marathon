@@ -20,6 +20,9 @@ What is happening at age 20? Brief summary of development.
 - Goal 1
 - Goal 2
 
+## Series to watch:
+ — The Godfather (Parts I–II): Mirrors Breaking Bad as a cautionary study of how rationalizing compromises for family or survival slowly erodes a person's soul.
+
 ---
 
 [← Age 19](age-19.md)
