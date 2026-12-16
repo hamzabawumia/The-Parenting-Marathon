@@ -23,6 +23,10 @@ What is happening at age 10? Brief summary of development.
 
 ## Series to watch:
 MythBusters Jr.: Teams middle and high school builders with Adam Savage to test physics, robotics, and engineering myths through full-scale experiments.
+
+Karate Kid the Movie
+
+
 ---
 
 [← Age 9](age-09.md) | [Next → Age 11](age-11.md)
