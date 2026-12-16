@@ -21,6 +21,9 @@ What is happening at age 17? Brief summary of development.
 - Goal 1
 - Goal 2
 
+
+## Series to watch:
+Age 17 — Abstract: The Art of Design: Profiles world-leading creators to teach engineering, architecture, visual communication, and creative problem-solving.
 ---
 
 [← Age 16](age-16.md) | [Next → Age 18](age-18.md)
