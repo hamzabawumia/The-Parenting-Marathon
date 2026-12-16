@@ -31,5 +31,9 @@ What is happening at age 8? Brief summary of development.
 - Goal 2
 
 ---
+## Series to watch:
+• Carmen Sandiego (2019): Blends globe-trotting adventure with lessons in world geography, local cultures, and history.
+• Age 8 — Xavier Riddle and the Secret Museum
+: Introduces historical figures and biographies by showing how famous leaders solved problems as children.
 
 [← Age 7](age-07.md) | [Next → Age 9](age-09.md)
