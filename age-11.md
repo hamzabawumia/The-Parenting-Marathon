@@ -21,6 +21,10 @@ What is happening at age 11? Brief summary of development.
 - Goal 1
 - Goal 2
 
+## Series to Watch:
+• Age 11 — Horrible Histories: Uses sketch comedy and parodies to teach world history, ancient civilizations, and historical eras.
+• Age 11 — Science Max: Experiments at Large: Scales up tabletop science projects into large-scale physics and chemistry demonstrations.
 ---
+
 
 [← Age 10](age-10.md) | [Next → Age 12](age-12.md)
