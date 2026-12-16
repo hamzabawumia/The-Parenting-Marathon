@@ -36,4 +36,6 @@ What is happening at age 8? Brief summary of development.
 • Age 8 — Xavier Riddle and the Secret Museum
 : Introduces historical figures and biographies by showing how famous leaders solved problems as children.
 
+Sound of Music (The Movie)
+
 [← Age 7](age-07.md) | [Next → Age 9](age-09.md)
