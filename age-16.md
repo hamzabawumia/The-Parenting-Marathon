@@ -21,6 +21,8 @@ What is happening at age 16? Brief summary of development.
 - Goal 1
 - Goal 2
 
+## Series to Watch:
+Age 16 — Explained (Netflix): Delivers concise, data-driven deep dives into economics, technology, psychology, and global current events.
 ---
 
 [← Age 15](age-15.md) | [Next → Age 17](age-17.md)
