@@ -21,6 +21,8 @@ What is happening at age 13? Brief summary of development.
 - Goal 1
 - Goal 2
 
+## Series to watch:
+Age 13 — Cosmos: A Spacetime Odyssey: Hosted by Neil deGrasse Tyson, this documentary series connects astronomy, physics, evolution, and the history of science.
 ---
 
 [← Age 12](age-12.md) | [Next → Age 14](age-14.md)
