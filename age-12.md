@@ -21,6 +21,8 @@ What is happening at age 12? Brief summary of development.
 - Goal 1
 - Goal 2
 
+## Series to Watch:
+Age 12 — The Adventures of Young Indiana Jones: Follows a young adventurer meeting real historical figures and witnessing pivotal early-20th-century events.
 ---
 
 [← Age 11](age-11.md) | [Next → Age 13](age-13.md)
